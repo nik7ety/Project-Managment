@@ -6,15 +6,15 @@
 
 body {
     font-family: Tahoma, Verdana, sans-serif;
-    color:  #c26700;
-    background-color: #383838;
+    color:  #904d00;
+    background-color: #311717;
 }
 
 .header {
-    background-color: rgb(65, 0, 0);
+    background-color: rgb(88, 0, 0);
     color: #ffffff;
     display: flex;
-    justify-content: spece-between;
+    /* тут должен был быть justify-content: space-between; но вариант расположения без него показался привлекательнее */
     align-items: center;
     padding: 20px 50px;
 }
@@ -35,4 +35,168 @@ body {
 
 .nafnaf a:hover{
     color: #ff0000
+}
+
+.her {
+    background-color: #944f00; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+}
+
+.her-con {
+    max-width: 50%;
+}
+
+.her-con h1 {
+    font-size: 48px;
+    color: #ff5500;
+    margin-bottom: 15px;
+}
+
+.her-con p {
+    font-size: 20px;
+    color: #9f0000;
+    margin-bottom: 30px;
+}
+
+
+.btn {
+    display: inline-block;
+    background-color: #920c00;
+    color: #322828;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #ff0000;
+    color:#fc8a8a;
+    transform: scale(1.05);
+}
+
+.her_peak_photo img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+
+.menu{
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 36px;
+    color: #920c00;
+    margin-bottom: 40px;
+}
+
+.cards-con {
+    display: flex;
+    justify-content: center;
+    gap: 30px; 
+}
+
+.card {
+    background-color: #bababa;
+    padding: 40px 20px;
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+.card h4 {
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+.card h5 {
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+
+.card p {
+    font-size: 20px;
+    color: #a67c52;
+    font-weight: bold;
+}
+
+.card h3:hover{
+    background-color: #383838;
+    color:rgb(243, 93, 0)
+}
+.card h4:hover{
+    background-color: #ff9900;
+    color:rgb(223, 243, 0)
+}
+.card h5:hover{
+    background-color: #592d00;
+}
+
+.footer {
+    background-color: #632202;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+    
+    .nafnaf a {
+        margin: 0 10px;
+    }
+
+    .her {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .her-con {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .her-con h1 {
+        font-size: 36px;
+    }
+
+    .her_peak_photo img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .cards-con{
+        flex-direction: column;
+        align-items: center;
+    }
 }
